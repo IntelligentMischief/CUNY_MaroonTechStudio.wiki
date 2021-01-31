@@ -3,7 +3,7 @@
 ***
 
 ## ENT3320 Tech Production  - Maroon Tech Studio
-Mondays & Wednesdays 6 - 8 pm
+Mondays & Wednesdays 6 - 8:30 pm
 
 ### Location: Online, via Zoom and Slack
 ### Instructors: Aisha Shillingford & Terry Marshall (Intelligent Mischief)
