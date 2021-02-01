@@ -80,9 +80,13 @@ In the case of an absence, check GitHub and contact a classmate to catch up on w
 
 
 ## Grading Policy:
+
 – 20% project proposal 
+
 – 25% team collaboration
+
 – 35% final project 
+
 – 20% participation 
  
 Participation will be graded out of 3 points:   
@@ -95,11 +99,17 @@ All assignments and projects will be graded on a standard A-F scale, according t
  
 ## Grading Rubric: 
 ### VALUES
+
 E - Excellent (90-100)
+
 G - Good (80-89)
+
 F - Fair (70-79)
+
 P - Poor (60-69)
+
 U - Unsatisfactory (0-59)
+
 
 ### Concept
 E: Core concept is intriguing, original, and well-explored
