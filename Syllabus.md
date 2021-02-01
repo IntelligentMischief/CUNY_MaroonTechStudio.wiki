@@ -243,7 +243,6 @@ Prototype Development
 ### Week Eight
 
 3/22
-
 Midpoint Presentations
 Protoype Development
 
