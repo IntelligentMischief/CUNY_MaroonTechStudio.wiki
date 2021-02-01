@@ -16,4 +16,8 @@ Will be responsible for recommending and determining tech and tools needed to cr
 
 Will be responsible for all things User Experience including graphics, music, etc.
 
+## Narrative Lead
+
+Will be responsible for developing the story/narrative for the production
+
 
