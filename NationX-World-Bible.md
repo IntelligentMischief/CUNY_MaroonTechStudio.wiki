@@ -1,0 +1,1 @@
+Here's a link to the [NationX World Bible](https://docs.google.com/document/d/121dTspFj-goHvr2JxfNY74oxITWw33GvPriLABy5FmI/edit)
