@@ -10,7 +10,7 @@ Will be responsible for team communication & timelines & ensuring everyone hits 
 
 ## Tech Lead
 
-Will be responsible for recommending and determining tech and tools needed to create the prototype.
+Will be responsible for recommending and determining tech and programming tools needed to create the prototype.
 
 ## Experience Lead
 
