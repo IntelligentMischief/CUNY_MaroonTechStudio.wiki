@@ -287,48 +287,48 @@ Prototype Development
 
 ### Week Eleven
 
-4/17
+4/19
 Prototype Development
 
 
-4/19
+4/21
 Prototype Development
 
 ## PHASE 4: TEST
 
 ### Week Twelve
 
-4/24
+4/26
 Test in groups
 
-4/26
+4/28
 Tweaks and updates
 
 ### Week Thirteen
 
-5/1
+5/3
 Test with full class
 
-5/3
+5/5
 Final tweaks and updates
 
 ### Week Fourteen
 
-5/8
+5/10
 Work on Pitch Decks
 
-5/10
+5/12
 Work on Pitch Decks
 
 ## PHASE 5: LAUNCH
 
 ### Week Fifteen
 
-5/15
+5/17
 Final tweaks and updates
 Finalize Pitch Decks
 
-5/17
+5/19
 Final Class
 Pitches to Client/Guests
 Celebration
